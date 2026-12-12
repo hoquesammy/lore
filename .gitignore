@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vercel/
+*.jpg
+test.pdf
+.env*
+release/
+
+/film/
+/*.pdf
+*.log
+*.err
+
